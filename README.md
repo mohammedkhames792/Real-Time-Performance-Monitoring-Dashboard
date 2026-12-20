@@ -13,7 +13,7 @@ Crafted around a dark-first observability palette (`#080D18` background, `#11182
 ---
 
 ## Table of Contents
-
+- [Live Demo](#live-demo)
 - [Screenshots & Preview](#screenshots--preview)
 - [Key Highlights & Architecture Principles](#key-highlights--architecture-principles)
 - [Tech Stack](#tech-stack)
@@ -23,7 +23,12 @@ Crafted around a dark-first observability palette (`#080D18` background, `#11182
 - [Developer](#developer)
 
 ---
+## Live demo
 
+[Open the live demo](https://real-time-performance-monitoring-da-seven.vercel.app/)
+
+---
+---
 ## Screenshots & Preview
 
 | Dashboard Overview | Nodes & Infrastructure Monitoring |
