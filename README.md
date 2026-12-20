@@ -14,13 +14,25 @@ Crafted around a dark-first observability palette (`#080D18` background, `#11182
 
 ## Table of Contents
 
+- [Screenshots & Preview](#screenshots--preview)
 - [Key Highlights & Architecture Principles](#key-highlights--architecture-principles)
 - [Tech Stack](#tech-stack)
 - [Features Overview](#features-overview)
 - [Project Structure](#project-structure)
-- [Zustand Stores & Persistence](#zustand-stores--persistence)
 - [Getting Started](#getting-started)
-- [Author](#author)
+- [Developer](#developer)
+
+---
+
+## Screenshots & Preview
+
+| Dashboard Overview | Nodes & Infrastructure Monitoring |
+| :---: | :---: |
+| ![Dashboard Overview](public/screenshots/dashboard-overview.jpg) | ![Nodes Monitoring](public/screenshots/nodes-monitoring.jpg) |
+
+| Traffic & Analytics | Mobile Light View |
+| :---: | :---: |
+| ![Traffic Analytics](public/screenshots/traffic-analytics.jpg) | <img src="public/screenshots/mobile-light.jpg" alt="Mobile Light View" width="240" /> |
 
 ---
 
@@ -51,7 +63,7 @@ Crafted around a dark-first observability palette (`#080D18` background, `#11182
 ### 1. Real-Time Monitoring Engine & KPI Overview
 - **Live KPI Cards:** Total Requests, Requests Per Second (RPS), Average Response Time, CPU Usage, Memory Usage, Network Usage, Error Rate, Active Users, System Uptime, and Overall System Health—each showing current value, previous window comparison, percentage change, trend indicator, mini sparkline, and status dot.
 - **Engine Controls & Time Ranges:** Pause/resume streaming, manual refresh, configurable update interval, latest update timestamp, customizable overview widgets, and global time filters (`5m`, `15m`, `30m`, `1h`, `6h`, `24h`).
-- > **Simulation Note:** All telemetry figures, server states, service checks, alerts, and logs are **locally simulated mock data** for frontend demonstration—not real infrastructure or live production monitoring.
+- **Simulation Note:** All telemetry figures, server states, service checks, alerts, and logs are **locally simulated mock data** for frontend demonstration—not real infrastructure or live production monitoring.
 
 ### 2. Performance Charts, Servers, Services & Traffic
 - **Performance Analytics:** Interactive charts for Requests Over Time (incoming, successful, failed), Response Time (average, min, max, P95, P99), CPU Usage, Memory Usage, Network Traffic, and Error Rate.
@@ -67,20 +79,25 @@ Crafted around a dark-first observability palette (`#080D18` background, `#11182
 ## Project Structure
 
 ```text
+index.html                  Vite entry point
+vercel.json                 Vercel deployment configuration
+vite.config.ts              Vite build configuration
+public/
+└── screenshots/            README preview captures
 src/
-├── app/                  # App shell, error boundary, and view router
+├── app/                    App shell, error boundary, and view router
 ├── components/
-│   ├── charts/           # TimeSeriesChart, MiniChart, and Sparkline
-│   ├── layout/           # Header, Sidebar, Toolbar, GlobalSearch, Notifications, Export/Widgets menus
-│   └── ui/               # Reusable primitives (Badge, Button, Card, Drawer, Inputs, Popover, Segmented)
-├── constants/            # Time ranges, thresholds, navigation, server & service seeds
-├── features/             # Domain views (overview, analytics, infrastructure, services, traffic, alerts, logs)
-├── hooks/                # Monitoring engine loop, KPI computation, range bucketing, chart theme, dismiss
-├── lib/                  # Pure helpers (CSV exporter, formatting, KPIs, series math, traffic distributions)
-├── services/             # Browser simulation engines (metrics, servers, services, alerts, logs)
-├── stores/               # Zustand stores (dashboard, monitoring, metrics, servers, services, alerts, logs)
-├── types/                # Strict TypeScript interfaces
-└── utils/                # Classname utility
+│   ├── charts/             TimeSeriesChart, MiniChart, and Sparkline
+│   ├── layout/             Header, Sidebar, Toolbar, GlobalSearch, Notifications, Export/Widgets menus
+│   └── ui/                 Reusable primitives (Badge, Button, Card, Drawer, Inputs, Popover, Segmented)
+├── constants/              Time ranges, thresholds, navigation, server & service seeds
+├── features/               Domain views (overview, analytics, infrastructure, services, traffic, alerts, logs)
+├── hooks/                  Monitoring engine loop, KPI computation, range bucketing, chart theme, dismiss
+├── lib/                    Pure helpers (CSV exporter, formatting, KPIs, series math, traffic distributions)
+├── services/               Browser simulation engines (metrics, servers, services, alerts, logs)
+├── stores/                 Zustand stores (dashboard, monitoring, metrics, servers, services, alerts, logs)
+├── types/                  Strict TypeScript interfaces
+└── utils/                  Classname utility
 ```
 
 ---
@@ -95,7 +112,7 @@ src/
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/mohammedkhames792/realtime-performance-monitoring-dashboard.git
+git clone [https://github.com/mohammedkhames792/realtime-performance-monitoring-dashboard.git](https://github.com/mohammedkhames792/realtime-performance-monitoring-dashboard.git)
 
 # 2. Navigate into the project directory
 cd realtime-performance-monitoring-dashboard
@@ -124,9 +141,10 @@ npm run preview
 
 ---
 
-## Author
+## Developer
 
 **Mohamed Khamis** — Front-End Developer
 
 [![GitHub](https://img.shields.io/badge/GitHub-Account-181717?style=flat&logo=github)](https://github.com/mohammedkhames792)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/mohamed-khamis-b50485270/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Website-0F172A?style=flat&logo=google-chrome)](https://my-portfolio-three-lemon-10.vercel.app/)
